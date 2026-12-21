@@ -1,7 +1,7 @@
 name: Build localized media kits
 on:
   push:
-    branches: [creator-facebook-refresh-2026-12-21]
+    branches: ['fix-social-links-*', 'creator-facebook-refresh-*']
     paths: ['scripts/build_media_kit_localized.py', 'media-kit/data.json', 'media-kit/translations.json', 'assets/translations.json']
 permissions:
   contents: write
@@ -28,11 +28,16 @@ jobs:
           for lang in ('EN','AR','RU'):
               r=PdfReader(f'media-kit/Media-Kit-{lang}.pdf')
               assert len(r.pages)==2, lang
+              urls=[str(a.get_object().get('/A',{}).get('/URI','')) for p in r.pages for a in p.get('/Annots',[])]
+              assert 'https://www.instagram.com/alialkhuzaee.ai/' in urls, (lang,urls)
+              assert 'https://www.youtube.com/@AliAlkhuzaee' in urls, (lang,urls)
+              assert not any('alialkhuzaee_startups' in u.lower() for u in urls), lang
               assert sum(len(p.get('/Annots',[])) for p in r.pages)>=10, lang
           PY
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add media-kit/Media-Kit-{EN,AR,RU}.pdf
+          cp media-kit/Media-Kit-EN.pdf media-kit/Ali-Alkhuzaee-Media-Kit.pdf
+          git add media-kit/Media-Kit-{EN,AR,RU}.pdf media-kit/Ali-Alkhuzaee-Media-Kit.pdf
           git diff --cached --quiet || git commit -m "Build three localized media kit PDFs"
-          git push origin HEAD:creator-facebook-refresh-2026-12-21
+          git push origin HEAD:${GITHUB_REF_NAME}
