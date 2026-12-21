@@ -1,16 +1,160 @@
 {
-  "updated": "2026-10-26",
+  "updated": "2026-12-21",
   "platforms": {
+    "Facebook": "https://www.facebook.com/AliAlkhuzaeeStartups",
     "Instagram": "https://www.instagram.com/alialkhuzaee_startups",
-    "TikTok": "https://www.tiktok.com/@ali.ai.automation",
     "YouTube": "https://youtube.com/@alialkhuzaee_startups?si=R4hAp1R5Nk3awxu0",
-    "Snapchat": "https://snapchat.com/t/vdy8jGkt",
     "LinkedIn": "https://www.linkedin.com/in/ali-alkhuzaee-140bb01ba",
-    "X": "https://x.com/alialkhuzaee_?s=11"
+    "X": "https://x.com/alialkhuzaee_?s=11",
+    "GitHub": "https://github.com/Enigma7979",
+    "Notion": "https://fluorescent-pull-571.notion.site/Public-Portfolio-394cb7f2498180f78054e85fb41bdec4?source=copy_link"
   },
-  "metrics": [],
+  "metrics": [
+    {
+      "value": "1.8M",
+      "label": {
+        "en": "Facebook views · 30 days",
+        "ar": "مشاهدات فيسبوك · 30 يوماً",
+        "ru": "Просмотры Facebook · 30 дней"
+      },
+      "asOf": "2026-12-21",
+      "source": "Creator-supplied Facebook Insights screenshot, last 30 days, shared on 2026-12-21"
+    },
+    {
+      "value": "81,178",
+      "label": {
+        "en": "Interactions · 30 days",
+        "ar": "التفاعلات · 30 يوماً",
+        "ru": "Взаимодействия · 30 дней"
+      },
+      "asOf": "2026-12-21",
+      "source": "Creator-supplied Facebook Insights screenshot, last 30 days, shared on 2026-12-21"
+    },
+    {
+      "value": "19,311",
+      "label": {
+        "en": "Follows · 30 days",
+        "ar": "متابعات · 30 يوماً",
+        "ru": "Подписки · 30 дней"
+      },
+      "asOf": "2026-12-21",
+      "source": "Creator-supplied Facebook Insights screenshot, last 30 days, shared on 2026-12-21"
+    },
+    {
+      "value": "20K+",
+      "label": {
+        "en": "Facebook followers",
+        "ar": "متابعو فيسبوك",
+        "ru": "Подписчики Facebook"
+      },
+      "asOf": "2026-12-21",
+      "source": "Public Facebook page displayed 20K followers on 2026-12-21; rounded count"
+    }
+  ],
   "audience": null,
   "work": [
+    {
+      "id": "2367438114076849",
+      "platform": "Facebook Reels",
+      "title": {
+        "en": "WhatsApp APK files: a security risk",
+        "ar": "ملفات APK عبر واتساب: مخاطر أمنية",
+        "ru": "APK-файлы в WhatsApp: риски безопасности"
+      },
+      "topic": {
+        "en": "Digital safety",
+        "ar": "الأمان الرقمي",
+        "ru": "Цифровая безопасность"
+      },
+      "url": "https://www.facebook.com/reel/2367438114076849/",
+      "thumbnail": "/assets/media-kit/2367438114076849.jpg",
+      "views": "614K",
+      "asOf": "2026-12-21",
+      "source": "Public Facebook Reels grid, rounded view count observed on 2026-12-21"
+    },
+    {
+      "id": "1679396130647106",
+      "platform": "Facebook Reels",
+      "title": {
+        "en": "Know who is calling before answering",
+        "ar": "اعرف من يتصل بك قبل الرد",
+        "ru": "Узнайте, кто звонит, прежде чем ответить"
+      },
+      "topic": {
+        "en": "Digital safety",
+        "ar": "الأمان الرقمي",
+        "ru": "Цифровая безопасность"
+      },
+      "url": "https://www.facebook.com/reel/1679396130647106/",
+      "thumbnail": "/assets/media-kit/1679396130647106.jpg",
+      "views": "556K",
+      "asOf": "2026-12-21",
+      "source": "Public Facebook Reels grid, rounded view count observed on 2026-12-21"
+    },
+    {
+      "id": "2294979424617523",
+      "platform": "Facebook Reels",
+      "title": {
+        "en": "Is your password exposed online?",
+        "ar": "هل كلمة سرك مسرّبة على الإنترنت؟",
+        "ru": "Не утёк ли ваш пароль в интернет?"
+      },
+      "topic": {
+        "en": "Digital safety",
+        "ar": "الأمان الرقمي",
+        "ru": "Цифровая безопасность"
+      },
+      "url": "https://www.facebook.com/reel/2294979424617523/",
+      "thumbnail": "/assets/media-kit/2294979424617523.jpg",
+      "views": "404K",
+      "asOf": "2026-12-21",
+      "source": "Public Facebook Reels grid, rounded view count observed on 2026-12-21"
+    },
+    {
+      "id": "2583071572178448",
+      "platform": "Facebook Reels",
+      "title": {
+        "en": "Who can see your current location?",
+        "ar": "من يمكنه رؤية موقعك الحالي؟",
+        "ru": "Кто может видеть ваше местоположение?"
+      },
+      "topic": {
+        "en": "Digital safety",
+        "ar": "الأمان الرقمي",
+        "ru": "Цифровая безопасность"
+      },
+      "url": "https://www.facebook.com/reel/2583071572178448/",
+      "thumbnail": "/assets/media-kit/2583071572178448.jpg",
+      "views": "372K",
+      "asOf": "2026-12-21",
+      "source": "Public Facebook Reels grid, rounded view count observed on 2026-12-21"
+    },
+    {
+      "id": "1003525882821608",
+      "platform": "Facebook Reels",
+      "title": {
+        "en": "Deleted WhatsApp messages",
+        "ar": "رسائل واتساب المحذوفة",
+        "ru": "Удалённые сообщения WhatsApp"
+      },
+      "topic": {
+        "en": "Digital safety",
+        "ar": "الأمان الرقمي",
+        "ru": "Цифровая безопасность"
+      },
+      "url": "https://www.facebook.com/reel/1003525882821608/",
+      "thumbnail": "/assets/media-kit/1003525882821608.jpg",
+      "views": "325K",
+      "asOf": "2026-12-21",
+      "source": "Public Facebook Reels grid, rounded view count observed on 2026-12-21"
+    }
+  ],
+  "sources": {
+    "work": "https://www.facebook.com/AliAlkhuzaeeStartups/reels/",
+    "verifiedOn": "2026-12-21",
+    "previousWork": "https://www.youtube.com/@alialkhuzaee_startups/shorts"
+  },
+  "previousWork": [
     {
       "id": "XrUiMpdjRwE",
       "title": {
@@ -55,9 +199,5 @@
       ],
       "thumbnailNote": "Checked from a normal connection on 2026-10-26: oar2.jpg 200 1080x1920 (full vertical frame), maxresdefault.jpg 200 1280x720, sddefault.jpg 200 640x480, hqdefault.jpg 200 480x360, oardefault.jpg 404 (120x90 placeholder). Tried in this order at runtime; a 120x90 placeholder is skipped. A locally hosted cover at assets/media-kit/6m0NC1etQIU.(webp|jpg) is used first when present. The local cover (720x1280) is the oar2 frame, which is a frame from the video, not the designed cover; YouTube serves the designed cover only inside the 480x360 hqdefault/hq2 images. Replace the local file with a full-size export of the designed cover when available."
     }
-  ],
-  "sources": {
-    "work": "https://www.youtube.com/@alialkhuzaee_startups/shorts",
-    "verifiedOn": "2026-10-25"
-  }
+  ]
 }
