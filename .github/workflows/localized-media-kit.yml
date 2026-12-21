@@ -1,0 +1,38 @@
+name: Build localized media kits
+on:
+  push:
+    branches: [creator-facebook-refresh-2026-12-21]
+    paths: ['scripts/build_media_kit_localized.py', 'media-kit/data.json', 'media-kit/translations.json', 'assets/translations.json']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-core
+          pip install Pillow pypdf
+      - run: |
+          for lang in en ar ru; do MEDIA_KIT_LANG=$lang python scripts/build_media_kit_localized.py; done
+          python - <<'PY'
+          from pypdf import PdfReader
+          for lang in ('EN','AR','RU'):
+              r=PdfReader(f'media-kit/Media-Kit-{lang}.pdf')
+              assert len(r.pages)==2, lang
+              assert sum(len(p.get('/Annots',[])) for p in r.pages)>=10, lang
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media-kit/Media-Kit-{EN,AR,RU}.pdf
+          git diff --cached --quiet || git commit -m "Build three localized media kit PDFs"
+          git push origin HEAD:creator-facebook-refresh-2026-12-21

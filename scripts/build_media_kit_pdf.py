@@ -1,8 +1,9 @@
 """Build the standalone English Media Kit PDF from the current verified website content, in the book identity
 (From Zero to Hero palette via scripts/build_brand_css.py; portrait = the standing photograph, half-body crop).
 
-python scripts/build_media_kit_pdf.py   -> media-kit/Ali-Alkhuzaee-Media-Kit.pdf (two A4 pages, printed with Chromium)
-Metrics stay out of the PDF until dated, sourced data is approved in media-kit/data.json.
+python scripts/build_media_kit_pdf.py -> media-kit/Ali-Alkhuzaee-Media-Kit.pdf (two A4 pages, portable ReportLab renderer)
+Use --chromium for the optional HTML print renderer.
+Metrics and private/public-source distinctions are taken from the dated, approved data in media-kit/data.json.
 """
 from pathlib import Path
 from html import escape as e
@@ -135,28 +136,53 @@ h1,h2,h3{font-weight:700}
 .langs span{font-family:Manrope,"IBM Plex Sans Arabic",sans-serif}
 .channels a span,.mail,.short a{font-family:Manrope,"Noto Sans Math","Noto Sans Symbols 2",sans-serif}
 .foot{color:#9fb0c6}.paper .foot{color:#526174}
+/* Audience snapshot and five compact, uncropped vertical Facebook covers. */
+.hero{margin-top:5mm;gap:6mm}
+.hero h1{font-size:28pt}
+.facts{margin-top:4mm}.facts div{padding:2mm 3mm}
+.block{margin-top:4mm}
+.pdf-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm}
+.pdf-metrics div{background:#16263e;border:0.3mm solid rgba(248,247,243,.14);padding:2.4mm 2mm;border-radius:1.6mm}
+.pdf-metrics b{display:block;color:#e3a86b;font-size:17pt;line-height:1.15}
+.pdf-metrics span{display:block;font-size:6.8pt;color:#f8f7f3}
+.metric-note{font-size:6.7pt;color:#d5dce6;margin-top:1mm}
+.why .card{padding:2.5mm}.why .card p{font-size:7.1pt}
+.intl{gap:4mm}.langs div{aspect-ratio:auto;min-height:21mm;padding:2mm}
+.work{grid-template-columns:repeat(5,minmax(0,1fr));gap:2.2mm}
+.short .th{display:block;aspect-ratio:9/16}
+.short .th img{object-fit:contain}
+.short .th span{font-size:4.7pt;left:1mm;bottom:1mm;padding:.6mm 1mm}
+.pdf-views{display:block;color:#8a4f1c;font-size:10pt;margin-top:1.2mm;white-space:nowrap}
+.short h3{font-size:7.4pt;line-height:1.25}
+.short a{font-size:6.5pt}
+.reel-note{font-size:7pt;color:#526174;margin:-1mm 0 2mm}
+.channels{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5mm}
+.channels a{padding:1.2mm 2mm;font-size:7.4pt}
+.contact{margin-top:3mm;padding:3.3mm 5mm}
+.contact .mail{font-size:12pt;margin-top:1.8mm}.contact .phones{margin-top:1.6mm}
 '''.replace('IRIS',"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-100 -100 200 200'%3E%3Cg fill='none' stroke='%23F8F7F3' stroke-opacity='.08'%3E%3Ccircle r='96'/%3E%3Ccircle r='80'/%3E%3Ccircle r='62'/%3E%3Ccircle r='44'/%3E%3C/g%3E%3Cpath d='M-62 0A62 62 0 0 1 0-62' fill='none' stroke='%23E3A86B' stroke-opacity='.6' stroke-width='1.2'/%3E%3C/svg%3E")
 def page(cls,tag,body,n):
  return f'<section class="page {cls}"><div class="top"><span class="brand"><span class="mark">A</span>ALI ALKHUZAEE</span><span class="tag">{e(tag)}</span></div>{body}<div class="foot"><a href="https://alialkhuzaee.com">ALIALKHUZAEE.COM</a><span>0{n} / 02</span></div></section>'
 def build_html():
- facts=[('Content focus',HOME['factFocusV']),('Format',HOME['factFormatV']),('Content language',HOME['factLangV']),('Works in','AR · EN · RU'),('Based in',HOME['basedShort']),('Main channels','YouTube · Instagram · TikTok')]
+ facts=[('Content focus',HOME['factFocusV']),('Format',HOME['factFormatV']),('Content language',HOME['factLangV']),('Works in','AR · EN · RU'),('Based in',HOME['basedShort']),('Main channels','Facebook · Instagram · YouTube')]
  p1=('<div class="hero"><div><p class="label">'+e(COPY['eyebrow'])+'</p><h1>'+e(COPY['hero'])+'<em>'+e(COPY['name'])+'</em></h1><p class="lead">'+e(COPY['lead'])+'</p><p class="intro">'+e(COPY['intro'])+'</p>'
   '<div class="pills">'+''.join(f'<span>{e(COPY[k])}</span>' for k in ('pill1','pill2','pill3'))+'</div></div>'
-  f'<figure class="vf" style="margin:0"><img src="{uri("assets/portraits/ali-standing-half-533.webp",(30,45,73,255))}" alt=""><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i><span class="chip rec">REC</span><span class="chip fmt">9:16 · VERTICAL</span><figcaption><b>ALI ALKHUZAEE</b><span>AI &amp; Tech Creator · N8N Automation Engineer</span><span>{e(HOME["credential"])} · {e(HOME["founder"])}</span></figcaption></figure></div>'
+  f'<figure class="vf" style="margin:0"><img src="{uri("assets/portraits/ali-standing-half-533.webp",(30,45,73,255))}" alt=""><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i><span class="chip rec">REC</span><span class="chip fmt">9:16 · VERTICAL</span><figcaption><b>ALI ALKHUZAEE</b><span>AI &amp; Tech Creator · N8N Automation Engineer</span><span>{e(HOME["credential"])}</span></figcaption></figure></div>'
   '<dl class="facts">'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in facts)+'</dl>'
+  '<div class="block performance"><p class="label">FACEBOOK PERFORMANCE · 21 DEC 2026</p><div class="pdf-metrics">'+''.join(f'<div><b>{e(m["value"])}</b><span>{e(m["label"]["en"])}</span></div>' for m in DATA['metrics'])+'</div><p class="metric-note">30-day Facebook Insights supplied by creator; followers based on public rounded count.</p></div>'
   '<div class="block"><p class="label">'+e(COPY['whyLabel'])+'</p><h2>'+e(COPY['why'])+'</h2><div class="why">'+''.join(f'<div class="card"><b>{i+1:02d}</b><h3>{e(t)}</h3><p>{e(d)}</p></div>' for i,(t,d) in enumerate(COPY['whyCards']))+'</div></div>'
   '<div class="block intl"><div><p class="label">'+e(COPY['internationalLabel'])+'</p><h2>'+e(HOME['globalTitle'])+' <em>'+e(HOME['internationalAccent'])+'</em></h2><p>'+e(HOME['globalText'])+'</p><p style="margin-top:2mm">'+e(HOME['globalHistory'])+'</p><p class="loc">'+e(HOME['location'])+'</p></div>'
   '<div class="langs">'+''.join(f'<div><span>{m}</span><strong>{e(n)}</strong></div>' for m,n in zip(['ع','En','Ру'],HOME['languages']))+'</div></div>')
- shorts=''.join(f'<div class="short"><div class="th"><img src="{uri("assets/media-kit/"+v["id"]+".webp")}" alt=""><span>YOUTUBE SHORTS</span></div><small>{e(HOME["workTopics"][i])}</small><h3>{e(v["title"]["en"])}</h3><a href="{e(v["url"])}">Watch on YouTube ↗</a></div>' for i,v in enumerate(DATA['work']))
+ shorts=''.join(f'<div class="short"><a class="th" href="{e(v["url"])}"><img src="{uri(v["thumbnail"].lstrip("/"))}" alt=""><span>FACEBOOK REELS</span></a><strong class="pdf-views">{e(v["views"])} views</strong><h3>{e(v["title"]["en"])}</h3><a href="{e(v["url"])}">Watch Reel ↗</a></div>' for v in DATA['work'])
  p2=('<div class="block" style="margin-top:7mm"><p class="label">'+e(COPY['formatsLabel'])+'</p><h2>'+e(COPY['formatsTitle'])+'</h2><div class="formats">'+''.join(f'<div class="card"><b>{i+1:02d}</b><h3>{e(t)}</h3><p>{e(d)}</p></div>' for i,(t,d) in enumerate(COPY['formats']))+'</div></div>'
-  '<div class="block"><p class="label">'+e(COPY['workLabel'])+'</p><div class="work">'+shorts+'</div></div>'
+  '<div class="block"><p class="label">'+e(COPY['workLabel'])+'</p><p class="reel-note">Public, rounded lifetime view counts as of 21 December 2026.</p><div class="work">'+shorts+'</div></div>'
   '<div class="block"><p class="label">'+e(COPY['socialLabel'])+'</p><div class="channels">'+''.join(f'<a href="{e(u)}">{e(n)}<span>↗</span></a>' for n,u in DATA['platforms'].items())+'</div></div>'
   '<div class="contact"><h2>'+e(HOME['contactTitle'])+' '+e(HOME['contactAccent'])+'</h2><p>'+e(COPY['contactText'])+'</p><a class="mail" href="'+MAIL+'">ali@alialkhuzaee.com ↗</a>'
   '<div class="phones"><a href="tel:+32467685250">Belgium: +32 467 68 52 50</a><a href="tel:+380637171771">Ukraine: +380 63 717 17 71</a></div></div>')
  return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ali Alkhuzaee | Media Kit &amp; Brand Partnerships</title>'
   f'<meta name="author" content="Ali Alkhuzaee"><link rel="stylesheet" href="{FONTS}"><style>{CSS}</style></head><body>'
   +page('dark','MEDIA KIT / 2026',p1,1)+page('paper','BRAND PARTNERSHIPS',p2,2)+'</body></html>')
-RENDER_JS='''const {chromium}=require('playwright');(async()=>{const [src,pdf]=process.argv.slice(2);const b=await chromium.launch();const p=await b.newPage();
+RENDER_JS='''const {chromium}=require('playwright');(async()=>{const [src,pdf]=process.argv.slice(2);const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox']});const p=await b.newPage();
 await p.goto(src,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
 const overflow=await p.evaluate(()=>[...document.querySelectorAll('.page')].map((s,i)=>s.scrollHeight>s.clientHeight+2?i+1:0).filter(Boolean));
 await p.pdf({path:pdf,preferCSSPageSize:true,printBackground:true,tagged:true});console.log(JSON.stringify({overflow}));await b.close()})();'''
@@ -165,4 +191,9 @@ def main():
   html=Path(tmp)/'media-kit.html';html.write_text(build_html());js=Path(tmp)/'render.js';js.write_text(RENDER_JS)
   res=subprocess.run(['node',str(js),html.as_uri(),str(OUT)],check=True,capture_output=True,text=True)
  print(OUT,res.stdout.strip())
-if __name__=='__main__':main()
+if __name__=='__main__':
+ if '--chromium' in sys.argv: main()
+ else:
+  from build_media_kit_pdf_reportlab import build
+  build()
+

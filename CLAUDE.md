@@ -8,6 +8,12 @@ Permanent project rules for Claude working in this repository. Follow them in ev
 - Scope: the homepage, the Media Kit (`/media-kit/`), Digital Products, and the interactive presentation.
 - Keep this project **completely separate from AI Reels Production Studio**. Do not copy code, assets, content, or tasks between the two, and do not work on that project from here.
 
+## Creator positioning
+
+- Focus on AI, technology content, n8n automation, digital products and brand partnerships. Keep Study UA Plus only as a factual founder credential in the homepage About section; do not promote study/admission or employment services here.
+- Channels in order: Facebook, Instagram, YouTube, LinkedIn, X, GitHub, Notion. Do not list TikTok or Snapchat.
+- Use dated, verified public Reel counts and creator-supplied analytics. Do not present lifetime video views as 30-day totals.
+
 ## Languages
 
 - The website supports **Arabic, English, and Russian only** (`ar`, `en`, `ru`). Do not add other UI languages.
@@ -42,3 +48,4 @@ Do not do any of the following without explicit approval from Ali in the current
 - `scripts/prepare_portraits.py`: rebuilds optimized portrait derivatives.
 - `docs/redesign-review.md`: redesign review notes and preservation checks.
 - `dist/` is a local preview output and is git-ignored; production does not use it.
+
