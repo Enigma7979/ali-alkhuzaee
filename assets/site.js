@@ -13,6 +13,7 @@
  }catch{document.documentElement.dataset.translationError='true';return}
  function setLanguage(lang,updateUrl=true){
   if(!supported.includes(lang))lang='en';current=lang;const c={...translations[lang],...(product?productCopy[lang]:{})};if(kit)for(const key of ['eyebrow','hero','name','lead','intro','cta','pill1','pill2','pill3','whyLabel','why','whyIntro','whyCards','formatsLabel','formatsTitle','formatsIntro','formats','statsLabel','statsTitle','statsIntro'])c[key]=kitCopy[lang][key];
+  if(kit)document.querySelectorAll('a[href*="Media-Kit.pdf"],a[href*="Media-Kit-"]').forEach(el=>{const name='Media-Kit-'+lang.toUpperCase()+'.pdf';el.href='/media-kit/'+name+'?v=20261221';el.download=name});
   document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';select.value=lang;
   document.querySelectorAll('[data-i18n]').forEach(el=>{const value=c[el.dataset.i18n];if(typeof value==='string')el.textContent=value});
   document.querySelectorAll('[data-array]').forEach(el=>{const value=resolve(c,el.dataset.array);if(typeof value==='string')el.textContent=value});
