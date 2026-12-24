@@ -124,7 +124,7 @@
     "viewsLabel": "views",
     "statsLabel": "FACEBOOK PERFORMANCE",
     "statsTitle": "Audience & performance",
-    "statsIntro": "30-day Facebook Insights recorded on 21 December 2026; follower count reported by the creator on 24 December 2026."
+    "statsIntro": "30-day Facebook Insights and creator-reported follower count as of 24 December 2026. 1M viewers; 96% of views came from non-followers."
   },
   "ar": {
     "navAbout": "عن علي",
@@ -251,7 +251,7 @@
     "viewsLabel": "مشاهدة",
     "statsLabel": "أداء فيسبوك",
     "statsTitle": "الجمهور والأداء",
-    "statsIntro": "إحصائيات فيسبوك لآخر 30 يوماً بتاريخ 21 ديسمبر 2026؛ وعدد المتابعين وفق إفادة المنشئ بتاريخ 24 ديسمبر 2026."
+    "statsIntro": "إحصائيات فيسبوك لآخر 30 يوماً وعدد المتابعين وفق إفادة المنشئ بتاريخ 24 ديسمبر 2026. مليون مشاهد؛ 96% من المشاهدات من غير المتابعين."
   },
   "ru": {
     "navAbout": "Обо мне",
@@ -378,6 +378,6 @@
     "viewsLabel": "просмотров",
     "statsLabel": "СТАТИСТИКА FACEBOOK",
     "statsTitle": "Аудитория и показатели",
-    "statsIntro": "Данные Facebook Insights за последние 30 дней на 21 декабря 2026 года; число подписчиков сообщено автором 24 декабря 2026 года."
+    "statsIntro": "Данные Facebook Insights за 30 дней и число подписчиков по данным автора на 24 декабря 2026 года. 1 млн зрителей; 96% просмотров от неподписанных пользователей."
   }
 }

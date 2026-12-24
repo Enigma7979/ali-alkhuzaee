@@ -74,7 +74,7 @@ def build():
  for i,m in enumerate(DATA['metrics']):
   x=M+i*(mw+gap);box(x,343,mw,66,NAVY,'#34445d')
   txt(m['value'],x+10,353,19,COPPER,BOLD);wrap(m['label']['en'],x+10,379,mw-20,8.2,IVORY,REG,10,maxlines=2)
- wrap('30-day Insights: 21 Dec 2026. Followers reported by creator: 24 Dec 2026.',M,416,CW,8,LIGHT,REG,10,maxlines=2)
+ wrap('Creator-supplied 30-day Insights and follower count: 24 Dec 2026. 1M viewers; 96% non-follower views.',M,416,CW,8,LIGHT,REG,10,maxlines=2)
  label('WHY PARTNER WITH ALI?',M,450,True)
  gap=9; cardw=(CW-gap)/2
  for i,(title,desc) in enumerate(COPY['whyCards']):

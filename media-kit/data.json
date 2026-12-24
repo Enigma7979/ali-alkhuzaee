@@ -11,34 +11,34 @@
   },
   "metrics": [
     {
-      "value": "1.8M",
+      "value": "2.2M",
       "label": {
         "en": "Facebook views · 30 days",
         "ar": "مشاهدات فيسبوك · 30 يوماً",
         "ru": "Просмотры Facebook · 30 дней"
       },
-      "asOf": "2026-12-21",
-      "source": "Creator-supplied Facebook Insights screenshot, last 30 days, shared on 2026-12-21"
+      "asOf": "2026-12-24",
+      "source": "Creator-supplied Facebook Creator Dashboard screenshot, last 30 days, shared on 2026-12-24"
     },
     {
-      "value": "81,178",
+      "value": "90,975",
       "label": {
-        "en": "Interactions · 30 days",
-        "ar": "التفاعلات · 30 يوماً",
-        "ru": "Взаимодействия · 30 дней"
+        "en": "Engagement · 30 days",
+        "ar": "التفاعل · 30 يوماً",
+        "ru": "Вовлечённость · 30 дней"
       },
-      "asOf": "2026-12-21",
-      "source": "Creator-supplied Facebook Insights screenshot, last 30 days, shared on 2026-12-21"
+      "asOf": "2026-12-24",
+      "source": "Creator-supplied Facebook Creator Dashboard screenshot, last 30 days, shared on 2026-12-24"
     },
     {
-      "value": "19,311",
+      "value": "22,558",
       "label": {
         "en": "Follows · 30 days",
         "ar": "متابعات · 30 يوماً",
         "ru": "Подписки · 30 дней"
       },
-      "asOf": "2026-12-21",
-      "source": "Creator-supplied Facebook Insights screenshot, last 30 days, shared on 2026-12-21"
+      "asOf": "2026-12-24",
+      "source": "Creator-supplied Facebook Creator Dashboard screenshot, last 30 days, shared on 2026-12-24"
     },
     {
       "value": "24K+",
@@ -199,5 +199,12 @@
       ],
       "thumbnailNote": "Checked from a normal connection on 2026-10-26: oar2.jpg 200 1080x1920 (full vertical frame), maxresdefault.jpg 200 1280x720, sddefault.jpg 200 640x480, hqdefault.jpg 200 480x360, oardefault.jpg 404 (120x90 placeholder). Tried in this order at runtime; a 120x90 placeholder is skipped. A locally hosted cover at assets/media-kit/6m0NC1etQIU.(webp|jpg) is used first when present. The local cover (720x1280) is the oar2 frame, which is a frame from the video, not the designed cover; YouTube serves the designed cover only inside the 480x360 hqdefault/hq2 images. Replace the local file with a full-size export of the designed cover when available."
     }
-  ]
+  ],
+  "viewerSnapshot": {
+    "asOf": "2026-12-24",
+    "period": "Last 30 days",
+    "viewers": "1M",
+    "nonFollowerViewPercent": 96,
+    "source": "Creator-supplied Facebook Analytics screenshot, last 30 days, shared on 2026-12-24"
+  }
 }
