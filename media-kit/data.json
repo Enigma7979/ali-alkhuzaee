@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "platforms": {
     "Facebook": "https://www.facebook.com/AliAlkhuzaeeStartups",
     "Instagram": "https://www.instagram.com/alialkhuzaee.ai/",
@@ -41,14 +41,14 @@
       "source": "Creator-supplied Facebook Insights screenshot, last 30 days, shared on 2026-12-21"
     },
     {
-      "value": "20K+",
+      "value": "24K+",
       "label": {
         "en": "Facebook followers",
         "ar": "متابعو فيسبوك",
         "ru": "Подписчики Facebook"
       },
-      "asOf": "2026-12-21",
-      "source": "Public Facebook page displayed 20K followers on 2026-12-21; rounded count"
+      "asOf": "2026-12-24",
+      "source": "Creator-reported rounded Facebook follower count on 2026-12-24"
     }
   ],
   "audience": null,
