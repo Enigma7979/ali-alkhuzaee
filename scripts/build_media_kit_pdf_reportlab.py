@@ -69,12 +69,12 @@ def build():
  wrap('Connect your brand with an Arabic-speaking audience through practical technology demonstrations, clear storytelling and useful digital education.',M,229,290,11,LIGHT,REG,14.7,maxlines=5)
  box(357,86,198,215,NAVY,'#34445d',8)
  image('assets/portraits/ali-standing-half-533.webp',365,91,182,204)
- label('FACEBOOK PERFORMANCE',M,324,True);right('21 DECEMBER 2026',W-M,324,8,LIGHT,BOLD)
+ label('FACEBOOK PERFORMANCE',M,324,True)
  gap=8;mw=(CW-3*gap)/4
  for i,m in enumerate(DATA['metrics']):
   x=M+i*(mw+gap);box(x,343,mw,66,NAVY,'#34445d')
   txt(m['value'],x+10,353,19,COPPER,BOLD);wrap(m['label']['en'],x+10,379,mw-20,8.2,IVORY,REG,10,maxlines=2)
- wrap('30-day Facebook Insights supplied by creator; followers use the public rounded count.',M,416,CW,8,LIGHT,REG,10,maxlines=2)
+ wrap('Creator-supplied 30-day Insights and follower count: 24 Dec 2026. 1M viewers; 96% non-follower views.',M,416,CW,8,LIGHT,REG,10,maxlines=2)
  label('WHY PARTNER WITH ALI?',M,450,True)
  gap=9; cardw=(CW-gap)/2
  for i,(title,desc) in enumerate(COPY['whyCards']):
