@@ -39,33 +39,33 @@
     "socialTitle": "One creator. Multiple platforms.",
     "socialIntro": "Explore Ali’s channels and see the content in context.",
     "follow": "Explore channel",
-    "formatsLabel": "WAYS TO WORK TOGETHER",
-    "formatsTitle": "A format that fits your product.",
+    "formatsLabel": "Available collaboration formats",
+    "formatsTitle": "Brand Partnerships & Collaborations",
     "formatsIntro": "For SaaS, AI and technology brands worldwide: shape the campaign around your product, objectives, intended language and a useful, practical story.",
     "formats": [
       [
-        "Sponsored Reels & Short-form Videos",
-        "Creator-led stories designed for social feeds."
+        "Sponsored Posts",
+        "Sponsored content for social platforms."
       ],
       [
-        "AI Tool Reviews & Demonstrations",
-        "Explain a tool through useful, practical applications."
+        "Sponsored Reels",
+        "Creator-led short-form branded videos."
+      ],
+      [
+        "Dedicated Product Videos",
+        "Videos focused on your product or service."
+      ],
+      [
+        "Product Reviews",
+        "Practical reviews and demonstrations."
+      ],
+      [
+        "Long-Term Brand Partnerships",
+        "Ongoing brand campaigns and ambassadorships."
       ],
       [
         "Product Integrations",
         "Bring your product into relevant creator content."
-      ],
-      [
-        "Brand Partnerships",
-        "Collaborate on a focused creative campaign."
-      ],
-      [
-        "Educational Technology Campaigns",
-        "Make technology more approachable for Arabic-speaking audiences."
-      ],
-      [
-        "Long-term Brand Ambassadorships",
-        "Build continuity through an ongoing collaboration."
       ],
       [
         "Multilingual Campaigns",
@@ -148,33 +148,33 @@
     "socialTitle": "صانع محتوى واحد. منصات متعددة.",
     "socialIntro": "استكشف حسابات علي وشاهد المحتوى في سياقه.",
     "follow": "استكشف الحساب",
-    "formatsLabel": "فرص التعاون",
-    "formatsTitle": "صيغة تناسب منتجك.",
+    "formatsLabel": "أشكال التعاون المتاحة",
+    "formatsTitle": "الشراكات والتعاون مع العلامات التجارية",
     "formatsIntro": "لشركات البرمجيات كخدمة والذكاء الاصطناعي والتكنولوجيا حول العالم: نصوغ الحملة حول منتجك وأهدافك واللغة المطلوبة وقصة عملية مفيدة.",
     "formats": [
       [
-        "ريلز وفيديوهات قصيرة برعاية",
-        "قصص يقدّمها صانع المحتوى وتناسب منصات التواصل."
+        "المنشورات الإعلانية",
+        "محتوى برعاية العلامات التجارية على منصات التواصل."
       ],
       [
-        "مراجعات وعروض أدوات الذكاء الاصطناعي",
-        "تقديم الأداة من خلال تطبيقات عملية مفيدة."
+        "الريلز الإعلانية",
+        "فيديوهات قصيرة برعاية العلامات التجارية."
+      ],
+      [
+        "فيديوهات مخصصة للمنتجات",
+        "فيديوهات تركز على منتجك أو خدمتك."
+      ],
+      [
+        "مراجعات المنتجات",
+        "مراجعات وعروض عملية للمنتجات."
+      ],
+      [
+        "شراكات طويلة الأمد مع العلامات التجارية",
+        "حملات مستمرة وتعاون طويل الأمد."
       ],
       [
         "دمج المنتجات في المحتوى",
         "إظهار منتجك ضمن محتوى يرتبط باهتمامات الجمهور."
-      ],
-      [
-        "شراكات العلامات التجارية",
-        "تعاون لتنفيذ حملة إبداعية ذات هدف واضح."
-      ],
-      [
-        "حملات التكنولوجيا التعليمية",
-        "تقريب التكنولوجيا من الجمهور الناطق بالعربية."
-      ],
-      [
-        "سفير للعلامة التجارية",
-        "بناء تعاون مستمر ومتناسق على المدى الطويل."
       ],
       [
         "حملات متعددة اللغات",
@@ -257,33 +257,33 @@
     "socialTitle": "Один автор. Несколько платформ.",
     "socialIntro": "Изучите аккаунты Али и познакомьтесь с его контентом.",
     "follow": "Открыть аккаунт",
-    "formatsLabel": "ФОРМАТЫ СОТРУДНИЧЕСТВА",
-    "formatsTitle": "Формат под ваш продукт.",
+    "formatsLabel": "Доступные форматы сотрудничества",
+    "formatsTitle": "Партнёрство и сотрудничество с брендами",
     "formatsIntro": "Для SaaS-, ИИ- и технологических брендов по всему миру: кампания строится вокруг продукта, целей, выбранного языка и полезной практической истории.",
     "formats": [
       [
-        "Спонсорские Reels и короткие видео",
-        "Авторские истории для социальных платформ."
+        "Рекламные публикации",
+        "Спонсорский контент для социальных сетей."
       ],
       [
-        "Обзоры и демонстрации ИИ-инструментов",
-        "Представление инструмента через полезные практические примеры."
+        "Рекламные Reels",
+        "Короткие авторские рекламные видео."
+      ],
+      [
+        "Отдельные видео о продуктах",
+        "Видео, посвящённые вашему продукту или услуге."
+      ],
+      [
+        "Обзоры продуктов",
+        "Практические обзоры и демонстрации."
+      ],
+      [
+        "Долгосрочное партнёрство с брендами",
+        "Длительные кампании и амбассадорство."
       ],
       [
         "Интеграции продуктов",
         "Ваш продукт в тематическом авторском контенте."
-      ],
-      [
-        "Партнёрство с брендами",
-        "Совместная работа над целевой кампанией."
-      ],
-      [
-        "Кампании образовательных технологий",
-        "Знакомство арабоязычной аудитории с полезными технологиями."
-      ],
-      [
-        "Долгосрочное амбассадорство",
-        "Последовательное сотрудничество с брендом."
       ],
       [
         "Многоязычные кампании",
